@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50">
+
+    <!-- Navbar -->
+    <nav class="border-b bg-white">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+            <div class="flex items-center gap-3">
+                <div class="w-14 h-14 bg-yellow-500 rounded-xl flex items-center justify-center text-white font-bold">
+                    <img src="/public/assets/images/logo.jpeg" alt="">
+                </div>
+                <h1 class="text-2xl text-black font-semibold">TaskFlow</h1>
+            </div>
+
+            <ul class="hidden md:flex gap-10 text-gray-600">
+                <li><a href="#" class="hover:text-yellow-500">Home</a></li>
+                <li><a href="#" class="hover:text-yellow-500">Features</a></li>
+                <li><a href="#" class="hover:text-yellow-500">About</a></li>
+            </ul>
+
+            <div class="flex items-center gap-4">
+                <button class="text-gray-700">Login</button>
+
+                <button class="bg-yellow-500 text-white px-6 py-2 rounded-xl hover:bg-yellow-600">
+                    Register
+                </button>
+            </div>
+
+        </div>
+    </nav>
+
+    <section class="text-center py-24 px-4">
+
+        <div class="inline-block bg-yellow-100 text-yellow-600 font-semibold px-3 py-2 rounded-full text-xs mb-8">
+            <i class="bi bi-lightning"></i>
+            Supercharge your productivity
+        </div>
+
+        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight">
+            Every task,
+            <br>
+            <span class="text-yellow-500">
+                perfectly organized.
+            </span>
+        </h1>
+
+        <p class="max-w-3xl mx-auto text-gray-500 text-xl mt-8">
+            TaskFlow helps you manage tasks, set priorities,
+            track progress, and stay focused all in one
+            beautifully minimal workspace.
+        </p>
+
+        <div class="flex flex-col sm:flex-row justify-center gap-4 mt-10">
+
+            <button class="bg-yellow-500 text-white px-8 py-4 rounded-2xl shadow-lg hover:bg-yellow-600">
+                Get Started — it's free
+            </button>
+
+            <button class="bg-gray-200 px-8 py-4 rounded-2xl hover:bg-gray-300">
+                Sign in to your account
+            </button>
+
+        </div>
+    </section>
+
+    <!-- Dashboard Preview -->
+    <section class="max-w-5xl mx-auto px-6">
+
+        <div class="bg-white border rounded-3xl overflow-hidden shadow-lg">
+
+            <!-- Browser Header -->
+            <div class="flex items-center gap-2 p-4 border-b">
+                <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                <div class="w-3 h-3 rounded-full bg-green-400"></div>
+            </div>
+
+            <!-- Content -->
+            <div class="flex">
+
+                <!-- Sidebar -->
+                <div class="w-52 border-r p-5">
+                    <ul class="space-y-3">
+
+                        <li class="text-gray-500">
+                            Dashboard
+                        </li>
+
+                        <li class="bg-yellow-500 text-white px-4 py-2 rounded-xl">
+                            My Tasks
+                        </li>
+
+                        <li class="text-gray-500">
+                            Calendar
+                        </li>
+
+                        <li class="text-gray-500">
+                            Focus Mode
+                        </li>
+
+                    </ul>
+                </div>
+
+                <!-- Tasks -->
+                <div class="grid md:grid-cols-2 gap-4 p-5 flex-1">
+
+                    <div class="border rounded-xl p-4">
+                        <h3 class="font-semibold">
+                            Design System Update
+                        </h3>
+                        <span class="text-xs bg-yellow-100 text-yellow-600 px-2 py-1 rounded-full">
+                            In Progress
+                        </span>
+                    </div>
+
+                    <div class="border rounded-xl p-4">
+                        <h3 class="font-semibold">
+                            Q3 Financial Review
+                        </h3>
+                        <span class="text-xs bg-red-100 text-red-600 px-2 py-1 rounded-full">
+                            Overdue
+                        </span>
+                    </div>
+
+                    <div class="border rounded-xl p-4">
+                        <h3 class="font-semibold">
+                            Morning Workout
+                        </h3>
+                        <span class="text-xs bg-green-100 text-green-600 px-2 py-1 rounded-full">
+                            Completed
+                        </span>
+                    </div>
+
+                    <div class="border rounded-xl p-4">
+                        <h3 class="font-semibold">
+                            Read Clean Architecture
+                        </h3>
+                        <span class="text-xs bg-yellow-100 text-yellow-600 px-2 py-1 rounded-full">
+                            In Progress
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="py-24">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold mb-4">
+                    Everything you need to stay on top
+                </h2>
+
+                <p class="text-gray-500 text-lg">
+                    A complete productivity system built for clarity, speed and focus.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <div class="bg-white p-6 rounded-2xl border">
+                    <div class="text-4xl mb-4 bg-yellow-200 w-16 h-16 flex items-center justify-center rounded-full">
+                        <i class="bi bi-list-task text-yellow-600"></i>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-3">Task Management</h3>
+                    <p class="text-gray-500">
+                        Create, organize, and track tasks with priorities, categories, and due dates. Never miss a
+                        deadline again.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border">
+                    <div class="text-4xl mb-4 bg-blue-200 w-16 h-16 flex items-center justify-center rounded-full">
+                        <i class="bi bi-calendar-date text-blue-600"></i>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-3">Calendar View</h3>
+                    <p class="text-gray-500">
+                       Visualize all your tasks on a monthly calendar with color-coded priorities for at-a-glance planning.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border">
+                    <div class="text-4xl mb-4 bg-red-200 w-16 h-16 flex items-center justify-center rounded-full">
+                        <i class="bi bi-bell text-red-600"></i>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-3">Smart Reminders</h3>
+                    <p class="text-gray-500">
+                        Set custom reminders for any task and get notified before deadlines with our intelligent alert system.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border">
+                    <div class="text-4xl mb-4 bg-green-200 w-16 h-16 flex items-center justify-center rounded-full">
+                        <i class="bi bi-graph-up text-green-600"></i>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-3">
+                        Productivity Dashboard
+                    </h3>
+                    <p class="text-gray-500">
+                        Track your progress with rich analytics, completion rates, and weekly productivity insights.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-4xl mx-auto text-center px-6">
+
+            <h2 class="text-5xl font-bold text-slate-900 mb-4">
+                Ready to take control?
+            </h2>
+
+            <p class="text-xl text-gray-500 mb-10">
+                Join thousands of people who ship more with TaskFlow every day.
+            </p>
+
+            <button
+                class="bg-yellow-500 hover:bg-yellow-600 text-white font-semibold px-10 py-3 rounded-2xl shadow-lg shadow-yellow-200 transition">
+                Create your free account
+            </button>
+
+        </div>
+    </section>
+
+    <footer class="bg-white border-t">
+        <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-6">
+
+            <div class="flex items-center gap-3">
+                <div
+                    class="w-8 h-8 bg-yellow-500 rounded-lg flex items-center justify-center text-white font-bold text-sm">
+                    T
+                </div>
+
+                <span class="font-semibold text-lg">
+                    TaskFlow
+                </span>
+            </div>
+
+            <div class="flex gap-8 text-gray-500">
+                <a href="#" class="hover:text-yellow-500">Privacy</a>
+                <a href="#" class="hover:text-yellow-500">Terms</a>
+                <a href="#" class="hover:text-yellow-500">Help</a>
+                <a href="#" class="hover:text-yellow-500">Contact</a>
+            </div>
+
+            <p class="text-gray-400 text-sm">
+                © 2026 TaskFlow. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
