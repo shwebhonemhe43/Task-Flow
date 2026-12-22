@@ -10,6 +10,6 @@ if(!$con){
     die("Database connection failed: ". mysqli_connect_error());
 }
 
-msqli_set_charset($con, 'utf8mb4');
+mysqli_set_charset($con, 'utf8mb4');
 
 ?>
